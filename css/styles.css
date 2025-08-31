@@ -1,0 +1,86 @@
+  * {
+    margin: 0;
+    padding: o; /* vai resertar o site para deixar zerado */
+    
+  }
+  body {
+    background-color: black;
+   }
+
+
+        /* estilizar a parte nav */
+ul{
+    display: flex;
+    justify-content: space-between; /* vai alinhar as Pastas html,css e js uma do lado da outra */
+    list-style-type:none;   /*vai remover as bolinhas */
+    align-items: center ; /*alinhar mais ao centro */
+    padding: 16px; /* margem do top */
+}
+ a {
+    padding: 10px;
+    margin: 10px;
+    color: green;  /* madar o cor do texto do navegador*/
+    text-decoration: none; /* reirar a linha da baixo do texto**/
+
+ }
+ header img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;/* vai deixar a imgaem redonda*/
+    border: solid green;  /** vai colocar uma circulo em volta da imagem */
+   
+}
+ .center {
+    text-align-last: center; /* essse comando pode centraliza tanto texto como imagens*/
+}
+
+div {
+    text-align: center;  /* essse comando pode centraliza tanto texto como imagens*/
+    color: green;
+
+    
+}
+footer img {
+    display: flex;
+    justify-content: center;
+    height: 45px;
+    width: 45px;
+    border: solid green; /* borda verde nas imagens do navegador*/
+    border-radius: 50%;   /* deixa a imagens redonda*/
+   
+}
+footer {
+    display: flex;
+    justify-content: center; 
+}
+footer a {
+    margin: 20px; /*vai deixar uma distancia entra os links */
+   
+}
+ img {
+    width: 150px;
+    height: 150px;
+ }
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+.box2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+.box3 {
+    width: 10px;
+    height: 10px;
+}
+.box,h2 {
+    margin: 20px;
+}
+.maim, h1 {
+    text-align: center;
+}
